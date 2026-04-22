@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding">16dp</dimen>
+    <dimen name="drawer_width">320dp</dimen>
+    <dimen name="space_xs">2dp</dimen>
+    <dimen name="space_sm">4dp</dimen>
+    <dimen name="space_md">8dp</dimen>
+    <dimen name="space_lg">12dp</dimen>
+    <dimen name="space_xl">16dp</dimen>
+    <dimen name="space_2xl">20dp</dimen>
+    <dimen name="space_3xl">24dp</dimen>
+    <dimen name="icon_size_sm">24dp</dimen>
+    <dimen name="icon_size_md">40dp</dimen>
+    <dimen name="icon_size_lg">48dp</dimen>
+    <dimen name="detail_icon_size">72dp</dimen>
+    <dimen name="card_min_height_category">88dp</dimen>
+    <dimen name="card_min_height_recommendation">104dp</dimen>
+    <dimen name="nav_header_min_height">160dp</dimen>
+    <dimen name="nav_header_land_min_height">96dp</dimen>
+</resources>

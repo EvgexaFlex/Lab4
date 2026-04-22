@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.lab4.ui.home.HomeFragment"
+        android:label="@string/nav_home" />
+
+    <fragment
+        android:id="@+id/categoriesFragment"
+        android:name="com.example.lab4.ui.categories.CategoriesFragment"
+        android:label="@string/nav_categories" />
+
+    <fragment
+        android:id="@+id/recommendationsFragment"
+        android:name="com.example.lab4.ui.recommendations.RecommendationsFragment"
+        android:label="@string/nav_categories">
+        <argument
+            android:name="categoryId"
+            app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/cafesFragment"
+        android:name="com.example.lab4.ui.recommendations.RecommendationsFragment"
+        android:label="@string/category_coffee">
+        <argument
+            android:name="categoryId"
+            android:defaultValue="1"
+            app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/restaurantsFragment"
+        android:name="com.example.lab4.ui.recommendations.RecommendationsFragment"
+        android:label="@string/category_restaurants">
+        <argument
+            android:name="categoryId"
+            android:defaultValue="2"
+            app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/parksFragment"
+        android:name="com.example.lab4.ui.recommendations.RecommendationsFragment"
+        android:label="@string/category_parks">
+        <argument
+            android:name="categoryId"
+            android:defaultValue="3"
+            app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/familyFragment"
+        android:name="com.example.lab4.ui.recommendations.RecommendationsFragment"
+        android:label="@string/category_family">
+        <argument
+            android:name="categoryId"
+            android:defaultValue="4"
+            app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/museumsFragment"
+        android:name="com.example.lab4.ui.recommendations.RecommendationsFragment"
+        android:label="@string/category_museums">
+        <argument
+            android:name="categoryId"
+            android:defaultValue="5"
+            app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/recommendationDetailFragment"
+        android:name="com.example.lab4.ui.details.RecommendationDetailFragment"
+        android:label="@string/detail_title_label">
+        <argument
+            android:name="categoryId"
+            app:argType="integer" />
+        <argument
+            android:name="recommendationId"
+            app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/aboutFragment"
+        android:name="com.example.lab4.ui.about.AboutFragment"
+        android:label="@string/nav_about" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.lab4.ui.settings.SettingsFragment"
+        android:label="@string/nav_settings" />
+
+</navigation>

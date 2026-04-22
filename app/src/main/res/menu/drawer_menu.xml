@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/homeFragment"
+            android:icon="@drawable/ic_nav_home"
+            android:title="@string/nav_home" />
+        <item
+            android:id="@+id/categoriesFragment"
+            android:icon="@drawable/ic_nav_categories"
+            android:title="@string/nav_categories" />
+        <item
+            android:id="@+id/cafesFragment"
+            android:icon="@drawable/ic_category_coffee"
+            android:title="@string/category_coffee" />
+        <item
+            android:id="@+id/restaurantsFragment"
+            android:icon="@drawable/ic_category_restaurant"
+            android:title="@string/category_restaurants" />
+        <item
+            android:id="@+id/parksFragment"
+            android:icon="@drawable/ic_category_park"
+            android:title="@string/category_parks" />
+        <item
+            android:id="@+id/familyFragment"
+            android:icon="@drawable/ic_category_family"
+            android:title="@string/category_family" />
+        <item
+            android:id="@+id/museumsFragment"
+            android:icon="@drawable/ic_category_museum"
+            android:title="@string/category_museums" />
+        <item
+            android:id="@+id/aboutFragment"
+            android:icon="@drawable/ic_nav_info"
+            android:title="@string/nav_about" />
+        <item
+            android:id="@+id/settingsFragment"
+            android:icon="@drawable/ic_nav_settings"
+            android:title="@string/nav_settings" />
+    </group>
+</menu>
