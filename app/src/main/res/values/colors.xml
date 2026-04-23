@@ -1,5 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
+    <color name="primary">#0E5A8A</color>
+    <color name="on_primary">#FFFFFFFF</color>
+    <color name="primary_container">#D1E4FF</color>
+    <color name="on_primary_container">#001D31</color>
+    <color name="secondary">#4B616F</color>
+    <color name="secondary_container">#D1E5F5</color>
+    <color name="on_secondary_container">#071E2A</color>
+    <color name="tertiary">#6A5778</color>
+    <color name="tertiary_container">#F1DAFF</color>
+    <color name="on_tertiary_container">#241432</color>
+    <color name="surface">#F8F9FC</color>
+    <color name="surface_container">#EDF1F5</color>
+    <color name="on_surface">#1A1C1E</color>
+    <color name="outline">#72777D</color>
     <color name="white">#FFFFFFFF</color>
 </resources>
